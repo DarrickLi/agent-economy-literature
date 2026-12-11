@@ -14,8 +14,7 @@
 | B04 | [Scaling Small Agents Through Strategy Auctions](B04.md) | ICML 2026 | 方案竞标 | 智能体研究 | [PDF](../pdf/B04.pdf) |
 | B05 | [MasRouter: Learning to Route LLMs for Multi-Agent Systems](B05.md) | ACL 2025 | 角色与模型路由 | 智能体研究 | [PDF](../pdf/B05.pdf) |
 | B06 | [DiSRouter: Distributed Self-Routing for LLM Selections](B06.md) | ICLR 2026 | 分布式转发 | 智能体研究 | [全文](https://proceedings.iclr.cc/paper_files/paper/2026/file/e708577c4a0802320da036532281bc3b-Paper-Conference.pdf) |
-| B07 | [Online Ad Allocation with Predictions](B07.md) | NeurIPS 2023 | 带预测的在线分配 | 机制基础 | [全文](https://proceedings.neurips.cc/paper_files/paper/2023/file/3815d62554efad0878fad6c1c30ffda0-Paper-Conference.pdf) |
-| B08 | [Learning Equilibria in Matching Markets from Bandit Feedback](B08.md) | NeurIPS 2021 | 双边匹配与支付 | 机制基础 | [全文](https://proceedings.neurips.cc/paper_files/paper/2021/file/1b89a2e980724cb8997459fadb907712-Paper.pdf) |
-| B09 | [AdWords and Generalized Online Matching](B09.md) | JACM 2007 | 预算约束下的匹配 | 机制基础 | [全文](https://ics.uci.edu/~vazirani/Adwords.pdf) |
+| B10 | [Adaptive Bandit Algorithms for Contextual Matching Markets](B10.md) | ICML 2026 | 动态任务与稳定匹配 | 机制基础 | [PDF](../pdf/B10.pdf) |
+| B11 | [Feature-Based Online Bilateral Trade](B11.md) | ICLR 2025 | 双边交易与在线报价 | 机制基础 | [全文](https://proceedings.iclr.cc/paper_files/paper/2025/file/746cf1bc2337700f7f0c35c7b02638cc-Paper-Conference.pdf) |
 
 [贡献与共读](../CONTRIBUTING.md) · [下一方向 · 分工与协作](../03-collaboration/README.md)

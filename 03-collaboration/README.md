@@ -15,6 +15,6 @@
 | C05 | [Autonomous Agents for Collaborative Task under Information Asymmetry](C05.md) | NeurIPS 2024 | 私有信息与沟通成本 | 智能体研究 | [全文](https://proceedings.neurips.cc/paper_files/paper/2024/file/0534abc9e6db91683d82186ef0d68202-Paper-Conference.pdf) |
 | C06 | [More Capable, Less Cooperative? When LLMs Fail at Zero-Cost Collaboration](C06.md) | ICML 2026 | 协作意愿与能力 | 智能体研究 | [PDF](../pdf/C06.pdf) |
 | C07 | [Cooperate or Collapse: Emergence of Sustainable Cooperation in a Society of LLM Agents](C07.md) | NeurIPS 2024 | 公地博弈与持续协作 | 智能体研究 | [全文](https://proceedings.neurips.cc/paper_files/paper/2024/file/ca9567d8ef6b2ea2da0d7eed57b933ee-Paper-Conference.pdf) |
-| C08 | [Methods for task allocation via agent coalition formation](C08.md) | Artificial Intelligence 1998 | 联盟组建与任务分配 | 机制基础 | [全文](https://jmvidal.cse.sc.edu/library/shehory98a.pdf) |
+| C09 | [Shapley-Coop: Credit Assignment for Emergent Cooperation in Self-Interested LLM Agents](C09.md) | NeurIPS 2025 | 边际贡献与收益分配 | 智能体研究 | [全文](https://proceedings.neurips.cc/paper_files/paper/2025/file/80164880902980257ef58412322fc374-Paper-Conference.pdf) |
 
 [贡献与共读](../CONTRIBUTING.md) · [下一方向 · 验证与结算](../04-verification/README.md)
