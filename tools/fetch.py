@@ -21,8 +21,13 @@ def is_pdf(path):
         return b"%PDF-" in start and b"%%EOF" in stream.read()
 
 
+def card_id(path):
+    match = re.match(r"^([ABCD][0-9]{2})(?:-|$)", path.stem)
+    return match[1] if match else path.stem
+
+
 def fetch(card):
-    name = card.stem
+    name = card_id(card)
     dest = OUT / (name + ".pdf")
     if dest.exists():
         if is_pdf(dest):
@@ -58,7 +63,7 @@ def main():
     parser = argparse.ArgumentParser(description="下载到 local-pdfs/。省略编号时下载全部，已有文件会保留。")
     parser.add_argument("ids", nargs="*", help="如 A01 B02")
     args = parser.parse_args()
-    cards = {p.stem: p for p in ROOT.glob("0[1-4]-*/[ABCD][0-9][0-9].md")}
+    cards = {card_id(p): p for p in ROOT.glob("0[1-4]-*/[ABCD][0-9][0-9]*.md")}
     selected = sorted({x.upper() for x in args.ids} or cards)
     missing = set(selected).difference(cards)
     if missing:

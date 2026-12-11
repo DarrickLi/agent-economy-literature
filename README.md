@@ -8,10 +8,10 @@
 
 | 方向 | 篇数 | 核心关注 | 推荐先读 |
 | --- | ---: | --- | --- |
-| [身份、授权与声誉](01-identity/README.md) | 8 | 身份凭证、权限控制、多级转委托与声誉建立 | [SAGA](01-identity/A01.md) · [Talk, Judge, Cooperate](01-identity/A02.md) |
-| [发现与匹配](02-discovery/README.md) | 8 | 能力检索、冷启动、路由调度与双边匹配 | [AgentSelect](02-discovery/B01.md) · [Strategy Auctions](02-discovery/B04.md) |
-| [分工与协作](03-collaboration/README.md) | 8 | 任务拆解、组织编排、动态调度与协作激励 | [MetaGPT](03-collaboration/C01.md) · [AgentNet](03-collaboration/C03.md) |
-| [验证与结算](04-verification/README.md) | 8 | 交付验收、过程核验、分级复核、推理证明与公平结算 | [Agent-as-a-Judge](04-verification/D01.md) · [x402 支付研究](04-verification/D09.md) |
+| [身份、授权与声誉](01-identity/README.md) | 8 | 身份凭证、权限控制、多级转委托与声誉建立 | [SAGA](01-identity/A01-SAGA-A-Security-Architecture-for-Governing-AI-Agentic-Systems.md) · [Talk, Judge, Cooperate](01-identity/A02-Talk-Judge-Cooperate-Gossip-Driven-Indirect-Reciprocity-in-Self-Interested-LLM-Agents.md) |
+| [发现与匹配](02-discovery/README.md) | 8 | 能力检索、冷启动、路由调度与双边匹配 | [AgentSelect](02-discovery/B01-AgentSelect-Benchmark-for-Narrative-Query-to-Agent-Recommendation.md) · [Strategy Auctions](02-discovery/B04-Scaling-Small-Agents-Through-Strategy-Auctions.md) |
+| [分工与协作](03-collaboration/README.md) | 8 | 任务拆解、组织编排、动态调度与协作激励 | [MetaGPT](03-collaboration/C01-MetaGPT-Meta-Programming-for-A-Multi-Agent-Collaborative-Framework.md) · [AgentNet](03-collaboration/C03-AgentNet-Decentralized-Evolutionary-Coordination-for-LLM-based-Multi-Agent-Systems.md) |
+| [验证与结算](04-verification/README.md) | 8 | 交付验收、过程核验、分级复核、推理证明与公平结算 | [Agent-as-a-Judge](04-verification/D01-Agent-as-a-Judge-Evaluate-Agents-with-Agents.md) · [x402 支付研究](04-verification/D09-When-HTTP-402-Meets-the-Blockchain-Risks-on-Emerging-x402-Payments.md) |
 
 每篇论文卡片都包含正式出处、全文链接、**问题背景**和**这篇论文的方法**。论文编号保持不变，移出目录的编号留空，方便查找历史讨论。
 
